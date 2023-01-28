@@ -1,4 +1,4 @@
-# Welcome to the Zen.app Wiki.
+### Welcome to the Zen.app Wiki.
 
 Check out [[Support]] for any issues.
 
