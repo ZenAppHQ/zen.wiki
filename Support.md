@@ -1,3 +1,1 @@
-# Welcome to Zen.app support!
-
-## [macOS Permissions]
+# macOS Permissions for Zen.app
