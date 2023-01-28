@@ -6,4 +6,4 @@ Thanks for your feedback!
 
 ---
 [issues]: https://github.com/ZenAppHQ/zen/issues
-[email]: mailto:zen@bigbearlabs.com
+[email]: mailto:zen@bigbearlabs.com?subject=Feedback%20for%20Zen.app
