@@ -11,7 +11,7 @@ Zen.app asks you for these permissions upon first launch, when it finds the perm
 If you have trouble granting these permissions via the Permissions window that displays on launch, please delete the settings for Zen.app in the respective sections in System Settings, quit System Settings, and re-launch Zen.app and follow the instructions that show up.
 
 
-## More support
+# More support
 
 Please [create an issue] in this repository, or [e-mail the team].
 
